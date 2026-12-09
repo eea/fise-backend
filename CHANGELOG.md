@@ -1,6 +1,12 @@
 # Changelog
 
 
+## [6.1.6-3](https://github.com/eea/fise-backend/releases/tag/6.1.6-3) - 2026-12-09T13:59:32Z
+
+### Internal
+
+- chore: add release_docker.yml - [Laszlo Cseh -  [`d553f4a`](https://github.com/eea/fise-backend/commit/d553f4a7b218f5c616b43d612c1ec0cafe764012)]
+
 ## [6.1.6-2](https://github.com/eea/fise-backend/releases/tag/6.1.6-2) - 2026-11-12T00:31:38Z
 
 ### Plone
