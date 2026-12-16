@@ -1,6 +1,82 @@
 # Changelog
 
 
+## [6.1.7-1](https://github.com/eea/fise-backend/releases/tag/6.1.7-1) - 2026-12-15T16:08:32Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.6-2 ~ 6.1.7-1 
+
+##### eeacms/plone-backend:[6.1.7-1](https://github.com/eea/plone-backend/releases/tag/6.1.7-1)
+###### Plone
+
+###### Upgrade 6.1.6 ~ 6.1.7 
+
+* Plone [6.1.7](https://plone.org/download/releases/6.1.7)
+
+###### Internal
+
+- Upgrade Plone backend to 6.1.7
+
+Base image plone/plone-backend:6.1.7, fixing the 20261215 security
+advisories. Verified on the built image: Products.CMFPlone 6.1.7,
+Products.CMFEditions 4.0.8, Products.CMFDiffTool 4.0.6, AccessControl 7.9.
+
+Full container test suite: 11/11 passed on the built image. - [Alin Voinea - [`8be5647`](https://github.com/eea/plone-backend/commit/8be5647b877122a3cb9646e60c710f04e9b49546)]
+##### eeacms/plone-backend:[6.1.6-3](https://github.com/eea/plone-backend/releases/tag/6.1.6-3)
+###### Internal
+
+- ci(jenkins): build, test and push plone-backend image to Docker Hub from Jenkins
+
+On master push eeacms/plone-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 - [`627f99c`](https://github.com/eea/plone-backend/commit/627f99c9670813c5c7da9e77f9cd34de414d2a02)]
+
+### Internal
+
+- ci(jenkins): build, test and push fise-backend image to Docker Hub from Jenkins
+
+On master push eeacms/fise-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 -  [`f1eab73`](https://github.com/eea/fise-backend/commit/f1eab737113fc0ce16ed736a6028cccdd0306a14)]
+- ci(jenkins): build and push fise-backend-devel image from Jenkins
+
+On master, right after eeacms/fise-backend:latest is pushed and while it is
+still on the node, build develop/ and push eeacms/fise-backend-devel:latest. - [valentinab25 -  [`cc73e5c`](https://github.com/eea/fise-backend/commit/cc73e5c6cc246af6278e32ffdce004a99794012a)]
+- ci: remove the GitHub Actions image build
+
+It cannot install eea.fise.policy (only on eggrepo, which the GitHub
+runners cannot reach), so it failed on every tag. Images are built,
+tested and pushed by Jenkins. - [nileshgulia1 -  [`f1d3545`](https://github.com/eea/fise-backend/commit/f1d3545f3dff2aa9de085d847f39a59ad8932c39)]
+
+## [6.1.6-](https://github.com/eea/fise-backend/releases/tag/6.1.6-) - 2026-12-15T14:34:14Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.6-2 ~ 6.1.6-3 
+
+##### eeacms/plone-backend:[6.1.6-3](https://github.com/eea/plone-backend/releases/tag/6.1.6-3)
+###### Internal
+
+- ci(jenkins): build, test and push plone-backend image to Docker Hub from Jenkins
+
+On master push eeacms/plone-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 - [`627f99c`](https://github.com/eea/plone-backend/commit/627f99c9670813c5c7da9e77f9cd34de414d2a02)]
+
+### Internal
+
+- ci(jenkins): build, test and push fise-backend image to Docker Hub from Jenkins
+
+On master push eeacms/fise-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 -  [`f1eab73`](https://github.com/eea/fise-backend/commit/f1eab737113fc0ce16ed736a6028cccdd0306a14)]
+- ci(jenkins): build and push fise-backend-devel image from Jenkins
+
+On master, right after eeacms/fise-backend:latest is pushed and while it is
+still on the node, build develop/ and push eeacms/fise-backend-devel:latest. - [valentinab25 -  [`cc73e5c`](https://github.com/eea/fise-backend/commit/cc73e5c6cc246af6278e32ffdce004a99794012a)]
+- ci: remove the GitHub Actions image build
+
+It cannot install eea.fise.policy (only on eggrepo, which the GitHub
+runners cannot reach), so it failed on every tag. Images are built,
+tested and pushed by Jenkins. - [nileshgulia1 -  [`f1d3545`](https://github.com/eea/fise-backend/commit/f1d3545f3dff2aa9de085d847f39a59ad8932c39)]
+
 ## [6.1.6-3](https://github.com/eea/fise-backend/releases/tag/6.1.6-3) - 2026-12-09T13:59:32Z
 
 ### Internal
