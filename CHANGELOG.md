@@ -1,7 +1,7 @@
 # Changelog
 
 
-## [6.1.7-](https://github.com/eea/fise-backend/releases/tag/6.1.7-) - 2026-12-16T09:59:40Z
+## [6.1.7-2](https://github.com/eea/fise-backend/releases/tag/6.1.7-2) - 2026-12-16T09:59:40Z
 
 ### Plone
 
