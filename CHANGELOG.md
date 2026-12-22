@@ -1,6 +1,15 @@
 # Changelog
 
 
+## [6.1.7-5](https://github.com/eea/fise-backend/releases/tag/6.1.7-5) - 2026-12-22T19:11:39Z
+
+### Internal
+
+- chore: build and push amd64+arm64 images from Jenkins on one agent
+
+One docker agent for the whole job, no Rancher 1 upgrade stage, and the
+devel image (when DEVEL_IMAGE is set) pushed multi-arch as :latest. - [valentinab25 -  [`eb37b9c`](https://github.com/eea/fise-backend/commit/eb37b9cae1621fdcf1123bdad87319276a4f849d)]
+
 ## [6.1.7-4](https://github.com/eea/fise-backend/releases/tag/6.1.7-4) - 2026-12-18T00:45:25Z
 
 ### Dependency updates
